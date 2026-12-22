@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dekmor05-netizen.github.io/sitemap.xml
+Sitemap: https://dekmor05-netizen.github.io/dekmor-ror-checkin/sitemap.xml
